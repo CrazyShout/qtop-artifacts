@@ -1,0 +1,1 @@
+/Users/atlas/Documents/Playground/qtop/.venv/bin/python -m qtop_py.cli -s /Users/atlas/Documents/Playground/qtop/tests/plugins/slurm_samples/basic -c ON -F -b slurm

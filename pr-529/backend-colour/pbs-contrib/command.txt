@@ -1,0 +1,1 @@
+/Users/atlas/Documents/Playground/qtop/.venv/bin/python -m qtop_py.cli -c ON -s /Users/atlas/Documents/Playground/qtop/qtop_py/contrib -raF -b pbs

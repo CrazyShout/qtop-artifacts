@@ -1,0 +1,1 @@
+/Users/atlas/Documents/Playground/qtop/.venv/bin/python -m qtop_py.cli -s /Users/atlas/Documents/Playground/qtop/qtop_py/contrib -c ON -F -b oar

@@ -1,0 +1,1 @@
+/Users/atlas/Documents/Playground/qtop/.venv/bin/python -m qtop_py.cli -c ON -F -b demo

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="902" height="682" viewBox="0 0 902 682">
+<rect width="100%" height="100%" fill="#111111"/>
+<g font-family="Menlo, Consolas, monospace" font-size="13" fill="#f2f2f2">
+<text x="14" y="28"></text>
+<text x="14" y="45"></text>
+<text x="14" y="62">./qtop.py     ## Queueing System report tool. Press ? for help</text>
+<text x="14" y="79">v0.9.20260610 ## For feedback and updates, see: https://github.com/qtop/qtop</text>
+<text x="14" y="96">This data is simulated. As soon as you connect to one of the supported scheduling systems,</text>
+<text x="14" y="113">you will see live data from your cluster. Press q to Quit.</text>
+<text x="14" y="130">Please try it with watch: /Users/atlas/Documents/Playground/qtop/qtop.py -s &lt;SOURCEDIR&gt; -w [&lt;every_nr_of_sec&gt;]</text>
+<text x="14" y="147">===&gt; Job accounting summary &lt;=== 2026-07-11 17:19:16</text>
+<text x="14" y="164">Summary: Total:80 Up:58 Free:27 Nodes | 882/1672 cores |   882+7 jobs (R + Q)</text>
+<text x="14" y="181">Queues : urgent: 1 | transfer: 239 | batch: 642 + 7 | * implies blocked</text>
+<text x="14" y="198"></text>
+<text x="14" y="215">===&gt; Worker Nodes occupancy &lt;=== (wnid_lines/core_map/Node state/queue name)</text>
+<text x="14" y="232"> dn0foo|__4245_342505_2_################|-|b  |</text>
+<text x="14" y="249"> dn3foo|30_31501000___52################|b|tb |</text>
+<text x="14" y="266"> dn6foo|34__04441_4_5412__2_3320########|b|tb |</text>
+<text x="14" y="283"> dn9foo|________########################|d|   |</text>
+<text x="14" y="300">dn12foo|_25__45233433_5010520330########|b|tb |</text>
+<text x="14" y="317">dn15foo|_212224_55_0__0000020_01########|-|tb |</text>
+<text x="14" y="334">dn18foo|________________________########|d|   |</text>
+<text x="14" y="351">dn21foo|15055_1_022001401221100020454__2|b|tb |</text>
+<text x="14" y="368">dn24foo|________________________________|d|   |</text>
+<text x="14" y="385">dn27foo|________________################|d|   |</text>
+<text x="14" y="402">dn30foo|105__05__450_12_################|b|tb |</text>
+<text x="14" y="419">dn33foo|02_514__########################|b|tb |</text>
+<text x="14" y="436">dn36foo|1304_2042__40_23___32_22########|b|tb |</text>
+<text x="14" y="453">dn39foo|________________________########|d|   |</text>
+<text x="14" y="470">dn42foo|42_404_1043_0_1154203435########|b|tb |</text>
+<text x="14" y="487">dn45foo|34_41053########################|-|tb |</text>
+<text x="14" y="504">dn48foo|3_4154__2_4_54_512__5034_3525100|-|tb |</text>
+<text x="14" y="521">dn51foo|________########################|d|   |</text>
+<text x="14" y="538">dn54foo|________________################|d|   |</text>
+<text x="14" y="555">dn57foo|__20012255430240_2_522_0########|b|tb |</text>
+<text x="14" y="572">dn60foo|043304_34_22243_################|b|tb |</text>
+<text x="14" y="589">dn63foo|0120__10532100435313254___035_00|-|tb |</text>
+<text x="14" y="606">dn66foo|_03342_3########################|-|b  |</text>
+<text x="14" y="623">dn69foo|2514_5413_5_30100_35324522543330|b|tb |</text>
+<text x="14" y="640">dn72foo|1_4014_5__220_10410315_52_0_3___|b|tb |</text>
+<text x="14" y="657">dn75foo|4___50_4########################|-|b  |</text>
+</g>
+</svg>

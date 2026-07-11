@@ -1,0 +1,227 @@
+{
+  "artifact_dir": "/tmp/qtop-atlas-sample-gate",
+  "cases": 10,
+  "failed": 0,
+  "max_failures": 0,
+  "passed": 10,
+  "results": [
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/pbs-contrib",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-c",
+        "ON",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/qtop_py/contrib",
+        "-raF",
+        "-b",
+        "pbs"
+      ],
+      "missing_markers": [],
+      "name": "pbs-contrib",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "pbs",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/pbs-contrib/screenshot.svg",
+      "source": "qtop_py/contrib"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/sge-contrib",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/qtop_py/contrib",
+        "-c",
+        "ON",
+        "-Fadvv",
+        "-b",
+        "sge"
+      ],
+      "missing_markers": [],
+      "name": "sge-contrib",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "sge",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/sge-contrib/screenshot.svg",
+      "source": "qtop_py/contrib"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/slurm-basic",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/tests/plugins/slurm_samples/basic",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-basic",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/slurm-basic/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/basic"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/slurm-large_cluster",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/tests/plugins/slurm_samples/large_cluster",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-large_cluster",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/slurm-large_cluster/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/large_cluster"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/slurm-large_mixed",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/tests/plugins/slurm_samples/large_mixed",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-large_mixed",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/slurm-large_mixed/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/large_mixed"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/slurm-large_multi_partition",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/tests/plugins/slurm_samples/large_multi_partition",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-large_multi_partition",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/slurm-large_multi_partition/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/large_multi_partition"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/slurm-mixed",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/tests/plugins/slurm_samples/mixed",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-mixed",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/slurm-mixed/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/mixed"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/slurm-multi_partition",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/tests/plugins/slurm_samples/multi_partition",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-multi_partition",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/slurm-multi_partition/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/multi_partition"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/oar-contrib",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/atlas/Documents/Playground/qtop/qtop_py/contrib",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "oar"
+      ],
+      "missing_markers": [],
+      "name": "oar-contrib",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "oar",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/oar-contrib/screenshot.svg",
+      "source": "qtop_py/contrib"
+    },
+    {
+      "artifact": "/tmp/qtop-atlas-sample-gate/demo-generated",
+      "command": [
+        "/Users/atlas/Documents/Playground/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "demo"
+      ],
+      "missing_markers": [],
+      "name": "demo-generated",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "demo",
+      "screenshot": "/tmp/qtop-atlas-sample-gate/demo-generated/screenshot.svg",
+      "source": "."
+    }
+  ]
+}
